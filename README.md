@@ -1,4 +1,18 @@
-# defensive-fuzzer
+<div align="center">
+
+# 🛡️ defensive-fuzzer
+
+CLI de fuzzing defensivo para evaluar la resiliencia de APIs locales ante mutaciones controladas de datos benignos.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) ![Security](https://img.shields.io/badge/Security-Defensive-orange?style=flat)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[![Part of DC's portfolio](https://img.shields.io/badge/Portfolio-DC24857-181717?style=flat&logo=github)](https://github.com/DC24857)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-c-273b7458/)
+
+</div>
+
+---
 
 Herramienta CLI de **fuzzing defensivo** para evaluar la resiliencia de APIs locales
 y analizadores de archivos mediante mutaciones controladas de datos benignos.
@@ -74,3 +88,10 @@ src/defensive_fuzzer/
 ## Licencia
 
 MIT
+---
+
+<div align="center">
+
+<sub>Parte de mi portafolio · [Ver más proyectos](https://github.com/DC24857) · [LinkedIn](https://www.linkedin.com/in/david-c-273b7458/)</sub>
+
+</div>
